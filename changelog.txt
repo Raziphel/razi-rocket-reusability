@@ -116,7 +116,7 @@ Date: 20. 10. 2026
     - Added RAZI Library 1.2.0 offline data/runtime integration smoke tests.
 ---------------------------------------------------------------------------------------------------
 ---------------------------------------------------------------------------------------------------
-Version: 1.1.0 (Razi continuation)
+Version: 1.1.0
 Date: 20. 10. 2026
   Compatibility:
     - New internal name razi-rocket-reusability and original-mod incompatibility.
@@ -148,7 +148,7 @@ Date: 11. 20. 2024
     - Added Remnant Beacon, a way to prioritize used rockets spawning on specific platforms.
 
   Fixes:
-    - Used rockets now actually spawn only on platforms in orbit of the planet they launch from. 
+    - Used rockets now actually spawn only on platforms in orbit of the planet they launch from.
 ---------------------------------------------------------------------------------------------------
 Version: 1.0.4
 Date: 11. 19. 2024
