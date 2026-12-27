@@ -127,7 +127,8 @@ local function spawn_front_wreck(platform)
             limit = 1,
         })
         if #hull == 0 and
-            surface.can_place_entity({name = "used-rocket-asteroid", position = position}) then
+            surface.can_place_entity({name = "used-rocket-asteroid", position = position,
+                build_check_type = defines.build_check_type.script}) then
             -- Explicit positive Y movement is essential for stationary platforms.
             local wreck = surface.create_entity({
                 name = "used-rocket-asteroid",
