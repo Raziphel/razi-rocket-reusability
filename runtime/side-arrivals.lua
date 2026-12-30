@@ -64,6 +64,7 @@ function SideArrivals.try_spawn(platform, distance)
             })
             if #overlap == 0 and surface.can_place_entity({
                 name = WRECK_NAME, position = position,
+                build_check_type = defines.build_check_type.script,
             }) then
                 -- Aim for the hub area, not directly east/west into empty
                 -- space: short and wide platforms must still see the wreck.
